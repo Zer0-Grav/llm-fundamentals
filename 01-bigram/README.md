@@ -24,13 +24,22 @@ Training was performed locally on an older Dell laptop in WSL without a dedicate
 
 ## Usage
 
-Install dependencies:
+Tested with Python 3.14 on WSL.
+
+1. Create and activate a virtual environment:
 
 ```bash
-python -m pip install torch numpy --index-url https://download.pytorch.org/whl/cpu
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-Run the model:
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the model:
 
 ```bash
 python bigram_model.py
